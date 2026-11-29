@@ -83,7 +83,7 @@
    "tag": "v0.48-beta",
    "name": "Beta 0.48: Automatic ROM for imported tables",
    "date": "2026-11-26T17:30:41Z",
-   "prerelease": true,
+   "prerelease": false,
    "url": "https://github.com/SgtBilko76/VPinball-VR/releases/tag/v0.48-beta",
    "assets": [
     {
@@ -735,16 +735,16 @@
  ],
  "UrbanTerror4-VR": [
   {
-   "tag": "v1.0.1",
-   "name": "UrbanTerror4-VR 1.0.1",
-   "date": "2026-10-25T17:21:04Z",
+   "tag": "v1.0.2",
+   "name": "UrbanTerror4-VR 1.0.2",
+   "date": "2026-11-29T19:48:48Z",
    "prerelease": false,
-   "url": "https://github.com/SgtBilko76/UrbanTerror4-VR/releases/tag/v1.0.1",
+   "url": "https://github.com/SgtBilko76/UrbanTerror4-VR/releases/tag/v1.0.2",
    "assets": [
     {
-     "name": "UrbanTerror4-VR-v1.0.1.apk",
-     "size": 11216101,
-     "url": "https://github.com/SgtBilko76/UrbanTerror4-VR/releases/download/v1.0.1/UrbanTerror4-VR-v1.0.1.apk"
+     "name": "UrbanTerror4-VR-v1.0.2.apk",
+     "size": 11224293,
+     "url": "https://github.com/SgtBilko76/UrbanTerror4-VR/releases/download/v1.0.2/UrbanTerror4-VR-v1.0.2.apk"
     }
    ]
   }
@@ -925,9 +925,9 @@
  "gt4-vr": [
   {
    "tag": "v0.3.2-beta-specii",
-   "name": "GT4 Spec II VR 0.3.2-beta",
+   "name": "Gran Turismo 4 Spec II VR 0.3.2-beta",
    "date": "2026-11-13T08:18:55Z",
-   "prerelease": true,
+   "prerelease": false,
    "url": "https://github.com/SgtBilko76/gt4-vr/releases/tag/v0.3.2-beta-specii",
    "assets": [
     {
@@ -944,9 +944,9 @@
   },
   {
    "tag": "v0.3.2-beta-online",
-   "name": "GT4 Online VR 0.3.2-beta",
+   "name": "Gran Turismo 4 Online VR 0.3.2-beta",
    "date": "2026-11-13T08:19:09Z",
-   "prerelease": true,
+   "prerelease": false,
    "url": "https://github.com/SgtBilko76/gt4-vr/releases/tag/v0.3.2-beta-online",
    "assets": [
     {

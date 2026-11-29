@@ -318,6 +318,12 @@
   "versionCode": 101,
   "versionName": "1.0.1"
  },
+ "https://github.com/SgtBilko76/UrbanTerror4-VR/releases/download/v1.0.2/UrbanTerror4-VR-v1.0.2.apk": {
+  "minSdk": 25,
+  "package": "com.bilko.urtquest",
+  "versionCode": 102,
+  "versionName": "1.0.2"
+ },
  "https://github.com/SgtBilko76/VDrift-QuestVR/releases/download/v0.2.0/VDriftVR-0.2.0.apk": {
   "minSdk": 29,
   "package": "com.vdriftvr",

@@ -2864,9 +2864,10 @@
       "features": [
         "Head tracking with your real eye height, aiming with the right controller and a 3D crosshair",
         "Visible hands: the right hand holds the gun, the left hand follows the left controller or grabs the front grip for two-handed aiming",
+        "Reload with your hands: eject the magazine with the right grip, take a new one from your left hip and bring it to the gun",
         "Every weapon at its real size and shape, solid from all sides, its barrel lined up with the crosshair",
         "Scope zoom that follows your hand, with the game's own scope reticle",
-        "HUD on a panel that follows your view",
+        "HUD fixed in front of your eyes",
         "Menus on a curved screen with a laser pointer",
         "Virtual keyboard for your player name, passwords and chat",
         "Online play with the game's own server browser, or offline matches against bots",
@@ -2877,7 +2878,7 @@
         "Wi-Fi for the one-time game download (1.4 GB, free from [FrozenSand](https://www.urbanterror.info/downloads/)) and about 3 GB of free space while it installs, or your own Urban Terror 4.3.4 files"
       ],
       "install": [
-        "Sideload the APK with [SideQuest](https://sidequestvr.com/setup-howto) or `adb install -r UrbanTerror4-VR-v1.0.1.apk`. SideQuest is a Quest tool, so on PICO use adb or whichever sideloader you already use.",
+        "Sideload the APK with [SideQuest](https://sidequestvr.com/setup-howto) or `adb install -r UrbanTerror4-VR-v1.0.2.apk`. SideQuest is a Quest tool, so on PICO use adb or whichever sideloader you already use.",
         "Launch **UrbanTerror4-VR** from *Unknown Sources* and grant \"All files access\".",
         "On first launch a panel offers to download Urban Terror 4.3.4 (1.4 GB) from FrozenSand's official server. Press **I agree - download and install**: the app checks the download, installs it to `/sdcard/UrTQuest/q3ut4` and starts the game (Wi-Fi needed, a few minutes). An interrupted download continues where it stopped.",
         "Already have Urban Terror 4.3.4? Copy its `q3ut4` folder to `/sdcard/UrTQuest/` before the first launch (leave out `q3config.cfg`) and the download is skipped."
@@ -2896,8 +2897,8 @@
             "pick up"
           ],
           "grip": [
-            "hand near the gun -",
-            "two-handed aim"
+            "near the gun - two-handed aim",
+            "at the left hip - new magazine"
           ]
         },
         "right": {
@@ -2909,7 +2910,7 @@
           "b": "jump",
           "a": "crouch",
           "trigger": "fire",
-          "grip": "reload"
+          "grip": "eject magazine"
         }
       },
       "controls": {
@@ -2924,7 +2925,7 @@
           ],
           [
             "Right grip",
-            "Reload"
+            "Eject the magazine"
           ],
           [
             "Right stick up / down",
@@ -2969,6 +2970,10 @@
           [
             "Left grip (hand near the gun)",
             "Grab the front grip: two-handed aiming"
+          ],
+          [
+            "Left grip (hand at the left hip)",
+            "Take a new magazine; bring it to the gun to reload"
           ],
           [
             "Menus",
