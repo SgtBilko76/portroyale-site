@@ -81,9 +81,9 @@
  "VPinball-VR": [
   {
    "tag": "v0.49-beta",
-   "name": "Beta 0.49: ROM search uses your own ROMs first",
+   "name": "Beta 0.49",
    "date": "2026-12-01T08:57:23Z",
-   "prerelease": true,
+   "prerelease": false,
    "url": "https://github.com/SgtBilko76/VPinball-VR/releases/tag/v0.49-beta",
    "assets": [
     {

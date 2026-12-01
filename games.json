@@ -1300,7 +1300,7 @@
             "full + push again - afterburner",
             "press - autopilot (hold: warp out)"
           ],
-          "y": "next gun type",
+          "y": "next gun / link guns",
           "x": "next missile type",
           "menu": ["tap - pause menu", "hold - stick layout"],
           "trigger": "missiles",
