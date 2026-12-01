@@ -1261,6 +1261,142 @@
       ]
     },
     {
+      "slug": "openbf-vr",
+      "name": "Battlefront 1+2 VR",
+      "repo": "openbf-vr",
+      "category": "native",
+      "hero": "1-mygeeto.jpg",
+      "tagline": "Star Wars: Battlefront and Battlefront II as one game, in stereo VR with the weapon in your hand, standalone on Meta Quest.",
+      "about": [
+        "A standalone VR port of [openbf](https://github.com/sprucey149/openbf) by sprucey149 and contributors, the open-source reimplementation of *Star Wars: Battlefront* (2004) and *Star Wars: Battlefront II* (2005). Both games become one: BF2's menus and HUD, and all 34 ground maps of both games in Instant Action, from Mos Eisley and Hoth to Mygeeto and Felucia.",
+        "You fight in stereo 3D with the weapon in your right hand, grab rifles with both hands, throw grenades with a swing of your left hand and drive the vehicles. Menus, the death screen and the command post selection appear on a curved screen that stays fixed in the room.",
+        "The APK contains no game content: you build the game data on a PC from your own copies of **both** games and copy it to the headset."
+      ],
+      "features": [
+        "Head-tracked stereo 3D at 72 Hz on Quest 3",
+        "Weapon in your hand: aim with the right controller, the view stays with your head",
+        "Two-handed grip: hold the left grip at the barrel of rifles and launchers",
+        "Grenades thrown with a real swing of the left hand",
+        "All 34 ground maps of BF1 and BF2 in Instant Action, with their own vehicles, weapons and sounds",
+        "Curved menu screen fixed in the room, with a laser pointer",
+        "Vehicles, turrets and flyers on the sticks, like on a gamepad"
+      ],
+      "needs": [
+        "Meta Quest 3 (tested); Quest 3S / Pro / 2 untested",
+        "Your own copies of **both** *Star Wars: Battlefront* and *Star Wars: Battlefront II*: PS2 or Xbox disc images, or PC installs, in any mix. One game alone is not enough.",
+        "A PC (Windows, Linux or macOS) with about 30 GB free, [Rust](https://rustup.rs), Python 3, ffmpeg and adb, to build the game data once (about 9 GB)"
+      ],
+      "install": [
+        "Enable developer mode on your headset.",
+        "On the PC: `git clone https://github.com/SgtBilko76/openbf-vr.git`, put your disc images or PC install folders into its `iso` folder, then run `python scripts/pack.py --bake-only` there. It builds the game data from your copies (15-30 minutes). Never share that data: it is the games' own content.",
+        "Install the APK: download it below, use the browser installer, or `adb install -r Battlefront-1-2-VR-v0.1.0-beta.apk`.",
+        "Connect the headset by USB and run `python quest/push_data.py`: it copies the data to `/sdcard/Android/data/com.bilko.openbfvr/files` on the headset.",
+        "Put the headset on and start **Battlefront 1+2 VR** from *Library → Unknown Sources*."
+      ],
+      "controls_diagram": {
+        "left": {
+          "stick": [
+            "directions - move",
+            "press - sprint"
+          ],
+          "y": "next secondary",
+          "x": "vehicle in / out",
+          "menu": "pause",
+          "trigger": [
+            "secondary weapon,",
+            "swing - throw grenade"
+          ],
+          "grip": "hold at barrel - two hands"
+        },
+        "right": {
+          "stick": [
+            "left/right - snap turn",
+            "down - reload"
+          ],
+          "b": "next weapon",
+          "a": "jump",
+          "trigger": "fire"
+        }
+      },
+      "controls": {
+        "columns": [
+          "Controller",
+          "On foot",
+          "In the menus"
+        ],
+        "rows": [
+          [
+            "Right controller",
+            "Aim the weapon in your hand",
+            "Laser pointer"
+          ],
+          [
+            "Right trigger",
+            "Fire",
+            "Select"
+          ],
+          [
+            "A",
+            "Jump",
+            "Start / confirm"
+          ],
+          [
+            "B",
+            "Next weapon",
+            "Back"
+          ],
+          [
+            "Left trigger",
+            "Secondary weapon; hold, swing and release to throw a grenade",
+            ""
+          ],
+          [
+            "Left grip (at the barrel)",
+            "Two-handed grip",
+            ""
+          ],
+          [
+            "Left stick / click",
+            "Move (where you look) / sprint",
+            ""
+          ],
+          [
+            "Right stick left / right",
+            "30° snap turn",
+            ""
+          ],
+          [
+            "Right stick down",
+            "Reload",
+            ""
+          ],
+          [
+            "X",
+            "Enter / leave a vehicle",
+            ""
+          ],
+          [
+            "Y",
+            "Next secondary weapon",
+            ""
+          ],
+          [
+            "Left menu button, or B + Y",
+            "Pause menu",
+            ""
+          ]
+        ]
+      },
+      "controls_note": "In vehicles the left stick drives and the right stick aims, the triggers fire, B / Y switch seats and X leaves. Hold the Meta button to re-centre: the menu screen then appears straight ahead.",
+      "notes": [
+        "This is a beta, tested on a Meta Quest 3 with the PS2 discs of both games.",
+        "There is no separate BF1 mode: the BF1 maps are in Instant Action's map list next to the BF2 maps.",
+        "Space battles are disabled, as in openbf itself.",
+        "If the headset goes to sleep during a battle, close the game from the Quest menu before you play again."
+      ],
+      "credits": "Based on [openbf](https://github.com/sprucey149/openbf) by sprucey149 and contributors (MIT License), including its PC VR extension. Star Wars and Battlefront are trademarks of Lucasfilm Ltd. and Electronic Arts; this unofficial fan project is not affiliated with Lucasfilm, Disney, EA, LucasArts or Pandemic Studios and contains no game data. Pictures: captured on a Meta Quest 3."
+    },
+    {
       "slug": "freespace2",
       "name": "FreeSpace 2 VR",
       "repo": "FreeSpace2-VR",
