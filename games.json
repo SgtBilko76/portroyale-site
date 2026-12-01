@@ -1266,6 +1266,7 @@
       "repo": "openbf-vr",
       "category": "native",
       "hero": "1-endor-at-st.jpg",
+      "hero_in_gallery": true,
       "tagline": "Star Wars: Battlefront and Battlefront II as one game, in stereo VR with the weapon in your hand, standalone on Meta Quest.",
       "about": [
         "A standalone VR port of [openbf](https://github.com/sprucey149/openbf) by sprucey149 and contributors, the open-source reimplementation of *Star Wars: Battlefront* (2004) and *Star Wars: Battlefront II* (2005). Both games become one: BF2's menus and HUD, and all 34 ground maps of both games in Instant Action, from Mos Eisley and Hoth to Mygeeto and Felucia.",
