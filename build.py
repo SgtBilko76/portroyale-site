@@ -598,10 +598,9 @@ def build_game(site, cats, game, rels, prev_g, next_g):
     if hero_img is not None and hero_img in extra:
         # the hero is the page header picture, not one of the gallery shots
         extra = [p for p in extra if p != hero_img]
-    if game.get("hero_in_gallery") and imgs:
-        # games.json "hero_in_gallery": the header picture also opens the gallery
-        first = hero_img if hero_img is not None else imgs[0]
-        extra = [first] + [p for p in extra if p != first]
+    if hero_img is not None and not is_whole(hero_img) and hero_img.suffix.lower() != ".svg":
+        # the header picture also opens the gallery (not logos, banners or product photos)
+        extra = [hero_img] + [p for p in extra if p != hero_img]
     videos = game.get("videos") or ([{"id": game["video"], "label": game.get("video_label", "")}] if game.get("video") else [])
     gallery_items = []
     for v in videos:
