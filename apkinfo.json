@@ -348,6 +348,12 @@
   "versionCode": 100810048,
   "versionName": "Beta 0.48"
  },
+ "https://github.com/SgtBilko76/VPinball-VR/releases/download/v0.49-beta/VPinball-VR-Beta-0.49.apk": {
+  "minSdk": 29,
+  "package": "org.vpinball.vpinball_bgfx",
+  "versionCode": 100810049,
+  "versionName": "Beta 0.49"
+ },
  "https://github.com/SgtBilko76/WCSaga-VR/releases/download/v0.1.6-beta/WCSaga-VR-v0.1.6-beta.apk": {
   "minSdk": 29,
   "package": "com.bilko.wcsagavr",

@@ -80,16 +80,16 @@
  ],
  "VPinball-VR": [
   {
-   "tag": "v0.48-beta",
-   "name": "Beta 0.48: Automatic ROM for imported tables",
-   "date": "2026-11-26T17:30:41Z",
-   "prerelease": false,
-   "url": "https://github.com/SgtBilko76/VPinball-VR/releases/tag/v0.48-beta",
+   "tag": "v0.49-beta",
+   "name": "Beta 0.49: ROM search uses your own ROMs first",
+   "date": "2026-12-01T08:57:23Z",
+   "prerelease": true,
+   "url": "https://github.com/SgtBilko76/VPinball-VR/releases/tag/v0.49-beta",
    "assets": [
     {
-     "name": "VPinball-VR-Beta-0.48.apk",
+     "name": "VPinball-VR-Beta-0.49.apk",
      "size": 93812658,
-     "url": "https://github.com/SgtBilko76/VPinball-VR/releases/download/v0.48-beta/VPinball-VR-Beta-0.48.apk"
+     "url": "https://github.com/SgtBilko76/VPinball-VR/releases/download/v0.49-beta/VPinball-VR-Beta-0.49.apk"
     }
    ]
   }
