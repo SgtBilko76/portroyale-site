@@ -1275,6 +1275,7 @@
         "HUD fixed in front of the ship, with crosshair, target brackets and lead indicators lined up with your guns",
         "Full flight control on the controllers: jet-style sticks (right stick flies, left stick is the throttle lever with an afterburner push at full throttle), a radial menu on the left grip for flight functions and a comms ring on the right grip for wingmen orders, remappable in *Options → Controls*",
         "Training missions playable with the controllers",
+      "Mods and campaigns from [FSNebula](https://fsnebula.org) (like Knossos.NET): browse, install with dependencies and play them from the launcher panel (experimental)",
         "Chase view behind your ship",
         "Full lighting with ship shine, environment reflections and anti-aliasing",
         "Laser pointer for the menus, skippable cutscenes",
@@ -1287,10 +1288,10 @@
         "Your own copy of FreeSpace 2 ([GOG](https://www.gog.com/game/freespace_2) or [Steam](https://store.steampowered.com/app/273620/)), about 1.8 GB of game files"
       ],
       "install": [
-        "Sideload the APK with SideQuest or `adb install -r -g FreeSpace2-VR-v0.1.7-beta.apk`. SideQuest is a Quest tool, so on PICO use adb or whichever sideloader you already use.",
+        "Sideload the APK with SideQuest or `adb install -r -g FreeSpace2-VR-v0.1.8-beta.apk`. SideQuest is a Quest tool, so on PICO use adb or whichever sideloader you already use.",
         "Copy your game files to `/sdcard/FS2` on the headset: from your GOG or Steam install folder, the nine `.vp` files (`root_fs2.vp` … `warble_fs2.vp`) and the folders `data2` and `data3` (cutscenes). The app moves the cutscenes into place on the first start.",
         "Or, on a PC with Python 3 and the Quest on USB: [get_fs2_data.py](https://github.com/SgtBilko76/FreeSpace2-VR/blob/fs2-vr/tools/quest/get_fs2_data.py) (`python3 get_fs2_data.py <game folder or GOG setup_freespace_2_*.exe> --push`) copies them for you; the GOG offline installer is unpacked with [innoextract](https://constexpr.org/innoextract/).",
-        "Start **FreeSpace 2 VR** from *Unknown Sources* and allow \"access to all files\" when asked (on PICO: allow storage access; the game then restarts by itself)."
+        "Start **FreeSpace 2 VR** from *Unknown Sources* and allow \"access to all files\" when asked (on PICO: allow storage access; the game then restarts by itself). The app opens with a launcher panel: **Play** starts FreeSpace 2; **Get mods (FSNebula)** downloads mods and campaigns (experimental)."
       ],
       "controls_diagram": {
         "left": {
@@ -1304,7 +1305,10 @@
           "x": "next missile type",
           "menu": ["tap - pause menu", "hold - stick layout"],
           "trigger": "missiles",
-          "grip": "hold - radial menu"
+          "grip": [
+            "hold - radial menu",
+            "hold + X - missile double fire"
+          ]
         },
         "right": {
           "stick": [
@@ -1353,6 +1357,11 @@
           [
             "X / Y",
             "Next missile type / next gun type, link guns (press until both banks are selected)",
+            ""
+          ],
+          [
+            "Left grip (hold) + X",
+            "Missile double fire on/off (the game's Shift-/, asked for in training mission 2)",
             ""
           ],
           [
