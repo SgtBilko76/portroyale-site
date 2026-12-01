@@ -629,16 +629,16 @@
  ],
  "FreeSpace2-VR": [
   {
-   "tag": "v0.1.7-beta",
-   "name": "FreeSpace 2 VR v0.1.7-beta (Meta Quest 3 and PICO): comms ring",
-   "date": "2026-11-05T19:00:47Z",
+   "tag": "v0.1.8-beta",
+   "name": "FreeSpace 2 VR v0.1.8-beta (Meta Quest 3 and PICO): mods from FSNebula",
+   "date": "2026-12-01T16:37:42Z",
    "prerelease": false,
-   "url": "https://github.com/SgtBilko76/FreeSpace2-VR/releases/tag/v0.1.7-beta",
+   "url": "https://github.com/SgtBilko76/FreeSpace2-VR/releases/tag/v0.1.8-beta",
    "assets": [
     {
-     "name": "FreeSpace2-VR-v0.1.7-beta.apk",
-     "size": 22317345,
-     "url": "https://github.com/SgtBilko76/FreeSpace2-VR/releases/download/v0.1.7-beta/FreeSpace2-VR-v0.1.7-beta.apk"
+     "name": "FreeSpace2-VR-v0.1.8-beta.apk",
+     "size": 23523455,
+     "url": "https://github.com/SgtBilko76/FreeSpace2-VR/releases/download/v0.1.8-beta/FreeSpace2-VR-v0.1.8-beta.apk"
     }
    ]
   }
@@ -1005,6 +1005,22 @@
      "name": "SHA256SUMS.txt",
      "size": 91,
      "url": "https://github.com/SgtBilko76/ridgeracer5-vr/releases/download/v0.3.0/SHA256SUMS.txt"
+    }
+   ]
+  }
+ ],
+ "openbf-vr": [
+  {
+   "tag": "v0.1.0-beta",
+   "name": "Battlefront 1+2 VR v0.1.0-beta (Meta Quest)",
+   "date": "2026-12-01T20:27:43Z",
+   "prerelease": false,
+   "url": "https://github.com/SgtBilko76/openbf-vr/releases/tag/v0.1.0-beta",
+   "assets": [
+    {
+     "name": "Battlefront-1-2-VR-v0.1.0-beta.apk",
+     "size": 50103257,
+     "url": "https://github.com/SgtBilko76/openbf-vr/releases/download/v0.1.0-beta/Battlefront-1-2-VR-v0.1.0-beta.apk"
     }
    ]
   }

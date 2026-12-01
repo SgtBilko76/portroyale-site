@@ -186,6 +186,12 @@
   "versionCode": 8,
   "versionName": "0.1.7-beta"
  },
+ "https://github.com/SgtBilko76/FreeSpace2-VR/releases/download/v0.1.8-beta/FreeSpace2-VR-v0.1.8-beta.apk": {
+  "minSdk": 29,
+  "package": "com.bilko.fs2vr",
+  "versionCode": 9,
+  "versionName": "0.1.8-beta"
+ },
  "https://github.com/SgtBilko76/Hurrican-3D/releases/download/v1.1.0/Hurrican-PicoVR-v1.1.0.apk": {
   "minSdk": 29,
   "package": "com.hurricangame.pico",
@@ -444,6 +450,12 @@
   "versionCode": 3,
   "versionName": "0.2.0-beta"
  },
+ "https://github.com/SgtBilko76/openbf-vr/releases/download/v0.1.0-beta/Battlefront-1-2-VR-v0.1.0-beta.apk": {
+  "minSdk": 29,
+  "package": "com.bilko.openbfvr",
+  "versionCode": 1,
+  "versionName": "0.1.0-beta"
+ },
  "https://github.com/SgtBilko76/ridgeracer5-vr/releases/download/v0.3.0/RidgeRacerV-VR-0.3.0.apk": {
   "minSdk": 29,
   "package": "com.bilko.rr5vr",
@@ -477,3 +489,4 @@
   "versionName": "dawn-42"
  }
 }
+
