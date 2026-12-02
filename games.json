@@ -1273,6 +1273,7 @@
         "The APK contains no game content: you build the game data on a PC from your own copies of **both** games and copy it to the headset."
       ],
       "features": [
+        "🆕 **Brand new: one-click Windows installer:** one `.bat` file gets all the tools, builds the game data from your copies, installs the app and copies everything to the Quest",
         "Head-tracked stereo 3D at 72 Hz on Quest 3",
         "Weapon in your hand: aim with the right controller, the view stays with your head",
         "Two-handed grip: hold the left grip at the barrel of rifles and launchers",
@@ -1283,15 +1284,16 @@
       ],
       "needs": [
         "Meta Quest 3 (tested); Quest 3S / Pro / 2 untested",
-        "Your own copies of **both** *Star Wars: Battlefront* and *Star Wars: Battlefront II*: PS2 or Xbox disc images, or PC installs, in any mix. One game alone is not enough.",
-        "A PC (Windows, Linux or macOS) with about 30 GB free, [Rust](https://rustup.rs), Python 3, ffmpeg and adb, to build the game data once (about 9 GB)"
+        "Your own copies of **both** *Star Wars: Battlefront* and *Star Wars: Battlefront II*: PS2 or Xbox disc images (`.iso`, or `.zip` files containing them), or PC installs, in any mix. One game alone is not enough.",
+        "A Windows 10/11 PC with about 30 GB free and a USB data cable for the Quest, to build the game data once (about 9 GB). Linux and macOS work too, with the manual install"
       ],
       "install": [
-        "Enable developer mode on your headset.",
-        "On the PC: `git clone https://github.com/SgtBilko76/openbf-vr.git`, put your disc images or PC install folders into its `iso` folder, then run `python scripts/pack.py --bake-only` there. It builds the game data from your copies (15-30 minutes). Never share that data: it is the games' own content.",
-        "Install the APK: download it below, use the browser installer, or `adb install -r Battlefront-1-2-VR-v0.1.0-beta.apk`.",
-        "Connect the headset by USB and run `python quest/push_data.py`: it copies the data to `/sdcard/Android/data/com.bilko.openbfvr/files` on the headset.",
-        "Put the headset on and start **Battlefront 1+2 VR** from *Library → Unknown Sources*."
+        "Turn on developer mode on your headset (Meta Horizon app on your phone: *Devices → your headset → Headset settings → Developer mode*).",
+        "Download **`Install-Battlefront-VR.bat`** below and put it in a folder together with your copies of both games: disc images (`.iso`), `.zip` files containing them, or the PC install folders.",
+        "Double-click it. If Windows says *Windows protected your PC*, click *More info → Run anyway*. It downloads Python, Git, ffmpeg and adb into its own `BattlefrontVR` folder (no admin rights, nothing installed system-wide) and builds the game data from your copies (15-30 minutes). Never share that data: it is the games' own content.",
+        "Connect the Quest by USB when it asks and allow USB debugging in the headset. The installer installs the app and copies the game data (about 10 minutes).",
+        "Put the headset on and start **Battlefront 1+2 VR** from *Library → Unknown Sources*. After an update, just run the installer again: finished steps are skipped.",
+        "Linux or macOS: follow the manual install in [README-QUEST.md](https://github.com/SgtBilko76/openbf-vr/blob/quest/README-QUEST.md) (`python scripts/pack.py --bake-only`, `adb install -r Battlefront-1-2-VR-v0.1.1-beta.apk`, `python quest/push_data.py`)."
       ],
       "controls_diagram": {
         "left": {
@@ -1392,7 +1394,8 @@
         "This is a beta, tested on a Meta Quest 3 with the PS2 discs of both games.",
         "There is no separate BF1 mode: the BF1 maps are in Instant Action's map list next to the BF2 maps.",
         "Space battles are disabled, as in openbf itself.",
-        "If the headset goes to sleep during a battle, close the game from the Quest menu before you play again."
+        "If the headset goes to sleep during a battle, close the game from the Quest menu before you play again.",
+        "Installer problems: please open an issue on [GitHub](https://github.com/SgtBilko76/openbf-vr/issues) and attach `BattlefrontVR\\install.log`."
       ],
       "credits": "Based on [openbf](https://github.com/sprucey149/openbf) by sprucey149 and contributors (MIT License), including its PC VR extension. Star Wars and Battlefront are trademarks of Lucasfilm Ltd. and Electronic Arts; this unofficial fan project is not affiliated with Lucasfilm, Disney, EA, LucasArts or Pandemic Studios and contains no game data. Pictures: captured on a Meta Quest 3."
     },
