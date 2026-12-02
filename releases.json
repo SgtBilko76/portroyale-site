@@ -1011,16 +1011,31 @@
  ],
  "openbf-vr": [
   {
-   "tag": "v0.1.0-beta",
-   "name": "Battlefront 1+2 VR v0.1.0-beta (Meta Quest)",
-   "date": "2026-12-01T20:27:43Z",
+   "tag": "v0.1.1-beta",
+   "name": "Battlefront 1+2 VR v0.1.1-beta (Meta Quest): one-click Windows installer",
+   "date": "2026-12-02T18:11:21Z",
    "prerelease": false,
-   "url": "https://github.com/SgtBilko76/openbf-vr/releases/tag/v0.1.0-beta",
+   "url": "https://github.com/SgtBilko76/openbf-vr/releases/tag/v0.1.1-beta",
    "assets": [
     {
-     "name": "Battlefront-1-2-VR-v0.1.0-beta.apk",
+     "name": "Install-Battlefront-VR.bat",
+     "size": 15374,
+     "url": "https://github.com/SgtBilko76/openbf-vr/releases/download/v0.1.1-beta/Install-Battlefront-VR.bat"
+    },
+    {
+     "name": "Battlefront-1-2-VR-v0.1.1-beta.apk",
      "size": 50103257,
-     "url": "https://github.com/SgtBilko76/openbf-vr/releases/download/v0.1.0-beta/Battlefront-1-2-VR-v0.1.0-beta.apk"
+     "url": "https://github.com/SgtBilko76/openbf-vr/releases/download/v0.1.1-beta/Battlefront-1-2-VR-v0.1.1-beta.apk"
+    },
+    {
+     "name": "BattlefrontVR-Windows-Kit-v0.1.1-beta.zip",
+     "size": 23064986,
+     "url": "https://github.com/SgtBilko76/openbf-vr/releases/download/v0.1.1-beta/BattlefrontVR-Windows-Kit-v0.1.1-beta.zip"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 302,
+     "url": "https://github.com/SgtBilko76/openbf-vr/releases/download/v0.1.1-beta/SHA256SUMS.txt"
     }
    ]
   }

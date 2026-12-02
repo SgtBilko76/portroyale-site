@@ -450,7 +450,13 @@
   "versionCode": 3,
   "versionName": "0.2.0-beta"
  },
- "https://github.com/SgtBilko76/openbf-vr/releases/download/v0.1.0-beta/Battlefront-1-2-VR-v0.1.0-beta.apk": {
+ "https://github.com/SgtBilko76/openbf-vr/releases/download/v0.1.1-beta/Battlefront-1-2-VR-v0.1.1-beta.apk": {
+  "minSdk": 29,
+  "package": "com.bilko.openbfvr",
+  "versionCode": 2,
+  "versionName": "0.1.1-beta"
+ },
+"https://github.com/SgtBilko76/openbf-vr/releases/download/v0.1.0-beta/Battlefront-1-2-VR-v0.1.0-beta.apk": {
   "minSdk": 29,
   "package": "com.bilko.openbfvr",
   "versionCode": 1,
