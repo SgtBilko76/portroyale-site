@@ -1293,7 +1293,7 @@
         "Double-click it. If Windows says *Windows protected your PC*, click *More info → Run anyway*. It downloads Python, Git, ffmpeg and adb into its own `BattlefrontVR` folder (no admin rights, nothing installed system-wide) and builds the game data from your copies (15-30 minutes). Never share that data: it is the games' own content.",
         "Connect the Quest by USB when it asks and allow USB debugging in the headset. The installer installs the app and copies the game data (about 10 minutes).",
         "Put the headset on and start **Battlefront 1+2 VR** from *Library → Unknown Sources*. After an update, just run the installer again: finished steps are skipped.",
-        "Linux or macOS: follow the manual install in [README-QUEST.md](https://github.com/SgtBilko76/openbf-vr/blob/quest/README-QUEST.md) (`python scripts/pack.py --bake-only`, `adb install -r Battlefront-1-2-VR-v0.1.1-beta.apk`, `python quest/push_data.py`)."
+        "Linux or macOS: follow the manual install in [README-QUEST.md](https://github.com/SgtBilko76/openbf-vr/blob/quest/README-QUEST.md) (`python scripts/pack.py --bake-only`, `adb install -r Battlefront-1-2-VR-v0.1.2-beta.apk`, `python quest/push_data.py`)."
       ],
       "controls_diagram": {
         "left": {
@@ -1373,6 +1373,11 @@
             ""
           ],
           [
+            "Both sticks click",
+            "Toggle 30° snap / smooth turn; in a vehicle: flip the pitch axis",
+            ""
+          ],
+          [
             "X",
             "Enter / leave a vehicle",
             ""
@@ -1389,7 +1394,7 @@
           ]
         ]
       },
-      "controls_note": "In vehicles the left stick drives and the right stick aims, the triggers fire, B / Y switch seats and X leaves. Hold the Meta button to re-centre: the menu screen then appears straight ahead.",
+      "controls_note": "In vehicles the left stick drives and the right stick aims, the triggers fire, B / Y switch seats and X leaves. Click both sticks together to flip the pitch in a vehicle, or to switch between snap and smooth turning on foot. Hold the Meta button to re-centre: the menu screen then appears straight ahead.",
       "notes": [
         "This is a beta, tested on a Meta Quest 3 with the PS2 discs of both games.",
         "There is no separate BF1 mode: the BF1 maps are in Instant Action's map list next to the BF2 maps.",
