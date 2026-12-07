@@ -80,6 +80,25 @@
  ],
  "VPinball-VR": [
   {
+   "tag": "v0.52-beta",
+   "name": "Beta 0.52: settings crash fix + physical gamepad/keyboard input",
+   "date": "2026-12-07T17:21:00Z",
+   "prerelease": false,
+   "url": "https://github.com/SgtBilko76/VPinball-VR/releases/tag/v0.52-beta",
+   "assets": [
+    {
+     "name": "SHA256SUMS",
+     "size": 92,
+     "url": "https://github.com/SgtBilko76/VPinball-VR/releases/download/v0.52-beta/SHA256SUMS"
+    },
+    {
+     "name": "VPinball-VR-Beta-0.52.apk",
+     "size": 93901686,
+     "url": "https://github.com/SgtBilko76/VPinball-VR/releases/download/v0.52-beta/VPinball-VR-Beta-0.52.apk"
+    }
+   ]
+  },
+  {
    "tag": "v0.49-beta",
    "name": "Beta 0.49",
    "date": "2026-12-01T08:57:23Z",
@@ -1018,11 +1037,6 @@
    "url": "https://github.com/SgtBilko76/openbf-vr/releases/tag/v0.1.2-beta",
    "assets": [
     {
-     "name": "Install-Battlefront-VR.bat",
-     "size": 15374,
-     "url": "https://github.com/SgtBilko76/openbf-vr/releases/download/v0.1.2-beta/Install-Battlefront-VR.bat"
-    },
-    {
      "name": "Battlefront-1-2-VR-v0.1.2-beta.apk",
      "size": 50201561,
      "url": "https://github.com/SgtBilko76/openbf-vr/releases/download/v0.1.2-beta/Battlefront-1-2-VR-v0.1.2-beta.apk"
@@ -1031,6 +1045,11 @@
      "name": "BattlefrontVR-Windows-Kit-v0.1.2-beta.zip",
      "size": 23074604,
      "url": "https://github.com/SgtBilko76/openbf-vr/releases/download/v0.1.2-beta/BattlefrontVR-Windows-Kit-v0.1.2-beta.zip"
+    },
+    {
+     "name": "Install-Battlefront-VR.bat",
+     "size": 15374,
+     "url": "https://github.com/SgtBilko76/openbf-vr/releases/download/v0.1.2-beta/Install-Battlefront-VR.bat"
     },
     {
      "name": "SHA256SUMS.txt",
