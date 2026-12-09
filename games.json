@@ -5452,6 +5452,132 @@
       "credits": "Based on [Pinyon Shift](https://github.com/arcanite24/pinyon-shift) and its ShiftGlue SDK (BSD-3-Clause, derived from [Xenia](https://xenia.jp)); graphics on the headset through [Mesa](https://mesa3d.org) Turnip. Forza Horizon is a trademark of Microsoft; this unofficial fan project is not affiliated with Microsoft or Playground Games and contains no game data."
     },
     {
+      "slug": "mirrorsedge",
+      "name": "Mirror's Edge VR",
+      "repo": "mirrorsedge-vr",
+      "category": "native",
+      "tagline": "Faith's rooftop runs in stereo 3D, with your head as her view and your hands as her hands, standalone on Meta Quest 3.",
+      "about": [
+        "A standalone VR port of the PC (GOG) version of *Mirror's Edge* (2009), built on [RunnerRecompiled](https://github.com/singlemate/RunnerRecompiled): the game's x86 code is statically recompiled to native ARM code, no emulator runs while you play. The view follows your head in stereo 3D, Faith's arms and hands follow your controllers, and the VR controls follow my [Mirror's Edge VR mod for WinlatorXR](https://github.com/SgtBilko76/mirrors-edge-vr-WinlatorXR).",
+        "Comfort comes first: menus, videos and the main menu are shown on a fixed curved screen, cutscenes and the game's scripted sequences don't swing the picture around, and climbing and wall runs are held steady in front of you.",
+        "**Why you build the app on your PC:** the game belongs to EA, and a download that carried its code could not be shared. **RunnerBuilder**, a Windows program, translates the game's program on your PC from your own GOG copy, installs the app on your Quest and copies the game files to it. The result contains code from your copy of the game: keep it to yourself."
+      ],
+      "features": [
+        "Stereo 3D, the view follows your head; the stick turns you as well",
+        "Motion hands: Faith's arms and hands follow your controllers, the grips close her fingers",
+        "Grab with your hands: pick up, disarm and drop weapons with the grips",
+        "Climbing with auto-grab, or with your hands (launcher setting *VR climbing*)",
+        "Run by swinging your arms, jump by raising both hands, crouch by ducking",
+        "Menus, videos and the main menu on a fixed curved screen; cutscenes and climbing held steady",
+        "Bundled Mesa Turnip graphics driver built for the Quest, and a shader warm-up on the first start"
+      ],
+      "needs": [
+        "Meta Quest 3 (tested); Quest 2 / Pro / 3S untested",
+        "Your own *Mirror's Edge* from **GOG**, installed on a **Windows x64 PC** (other releases don't work)",
+        "About 16 GB free on the PC and 12 GB on the Quest"
+      ],
+      "install": [
+        "Enable developer mode on your Quest and turn on USB debugging.",
+        "Download **RunnerBuilder.exe** below and start it on your Windows PC. It isn't signed, so Windows may warn you the first time.",
+        "Choose the folder of your installed GOG game, accept the Android SDK terms and press **Build**. Choose your Quest (USB cable or Wi-Fi debugging): the game files are copied to it while the app is built (about 5 minutes on a fast PC, up to half an hour on a slow one), and the app is installed at the end.",
+        "On the Quest, start **Mirror's Edge** from *Library → Unknown Sources* and press Play. The first start prepares the shaders for a few seconds."
+      ],
+      "controls_diagram": {
+        "left": {
+          "stick": [
+            "move",
+            "press - run on/off"
+          ],
+          "y": "weapon",
+          "x": "reaction time",
+          "menu": "pause",
+          "trigger": "look-at hint",
+          "grip": "close hand / grab"
+        },
+        "right": {
+          "stick": [
+            "left/right - turn",
+            "up - jump",
+            "down - crouch",
+            "press - quick turn"
+          ],
+          "b": [
+            "objectives",
+            "menus - back"
+          ],
+          "a": "use",
+          "trigger": "attack",
+          "grip": "close hand / grab"
+        }
+      },
+      "controls": {
+        "columns": [
+          "Touch controller",
+          "Action"
+        ],
+        "rows": [
+          [
+            "Left stick",
+            "Move"
+          ],
+          [
+            "Left stick click",
+            "Run (toggle)"
+          ],
+          [
+            "Right stick left / right",
+            "Turn"
+          ],
+          [
+            "Right stick up",
+            "Jump"
+          ],
+          [
+            "Right stick down",
+            "Crouch / slide"
+          ],
+          [
+            "Right stick click",
+            "Quick turn (wall run: turn away, then jump off)"
+          ],
+          [
+            "Right trigger",
+            "Attack"
+          ],
+          [
+            "Left trigger",
+            "Look-at hint"
+          ],
+          [
+            "A",
+            "Use (doors, valves)"
+          ],
+          [
+            "B",
+            "Objectives; back in the menus"
+          ],
+          [
+            "X",
+            "Reaction time"
+          ],
+          [
+            "Y",
+            "Pick up / switch / drop weapon"
+          ],
+          [
+            "Grips",
+            "Close Faith's hands, grab, climb"
+          ],
+          [
+            "Menu",
+            "Pause"
+          ]
+        ]
+      },
+      "controls_note": "Gestures: swing both arms to run, raise both hands above your head to jump, duck to crouch.",
+      "credits": "[RunnerRecompiled](https://github.com/singlemate/RunnerRecompiled) contributors (recompilation, runtime, RunnerBuilder), [DXVK](https://github.com/doitsujin/dxvk), [Mesa](https://mesa3d.org) Turnip, [libadrenotools](https://github.com/bylaws/libadrenotools). *Mirror's Edge* is a trademark of Electronic Arts; this is an independent fan project."
+    },
+    {
       "slug": "snes9x",
       "name": "Snes9x 3D",
       "repo": "snes9x-3D",

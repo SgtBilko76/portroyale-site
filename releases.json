@@ -1044,5 +1044,31 @@
     }
    ]
   }
+ ],
+ "mirrorsedge-vr": [
+  {
+   "tag": "v1.0.0-vr",
+   "name": "Mirror's Edge VR 1.0.0-vr",
+   "date": "2026-12-09T18:30:14Z",
+   "prerelease": false,
+   "url": "https://github.com/SgtBilko76/mirrorsedge-vr/releases/tag/v1.0.0-vr",
+   "assets": [
+    {
+     "name": "RunnerBuilder.exe",
+     "size": 7653376,
+     "url": "https://github.com/SgtBilko76/mirrorsedge-vr/releases/download/v1.0.0-vr/RunnerBuilder.exe"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 174,
+     "url": "https://github.com/SgtBilko76/mirrorsedge-vr/releases/download/v1.0.0-vr/SHA256SUMS.txt"
+    },
+    {
+     "name": "THIRD-PARTY-NOTICES.txt",
+     "size": 19225,
+     "url": "https://github.com/SgtBilko76/mirrorsedge-vr/releases/download/v1.0.0-vr/THIRD-PARTY-NOTICES.txt"
+    }
+   ]
+  }
  ]
 }
