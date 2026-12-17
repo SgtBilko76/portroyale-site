@@ -56,10 +56,11 @@
         "**Table Downloader:** pick tables from the Visual Pinball Collection on archive.org right in the headset (**+ → Download from Archive.org**). ROM, backglass and NVRAM are installed with the table, ready to play",
         "**Main menu in VR** (Meta Quest and PICO): the table library opens on a curved screen, point with a controller and pull the trigger. Left stick click switches between your room (mixed reality) and a black VR space",
         "**Settings menu fixed:** opening Settings on the VR curved-screen menu no longer crashes the app (Beta 0.52)",
+        "**Coin door:** hold the left menu button (☰) during play to add a credit on tables that support it (Beta 0.53)",
         "**Mixed Reality (passthrough):** see your real room around the table, switchable instantly while playing. The VR room of the table is hidden, so only the machine stands in your room",
         "**Standard cabinet** for tables not built for VR: body, legs and backbox around the playfield, so the table stands in your room instead of floating",
         "**Backglass for tables not built for VR:** rebuilt from the desktop backdrop, including working EM score reels",
-        "**VR room switch:** show or hide the VR room of any table from the menu, and cycle the rooms of the tables which offer some (also by holding the menu button)",
+        "**VR room switch:** show or hide the VR room of any table from the menu, and cycle the rooms of the tables which offer some",
         "Adjustable table position, angle, size and distance",
         "Accidental Start presses are ignored while a ball is in play",
         "The menu pauses the game"
@@ -124,7 +125,7 @@
           ],
           [
             "☰ (left menu)",
-            "Open menu (**hold: next VR room**)",
+            "Open menu (**hold: coin door**)",
             "Back / close"
           ],
           [
