@@ -5470,8 +5470,9 @@
         "Climbing with auto-grab, or with your hands (launcher setting *VR climbing*)",
         "Run by swinging your arms, jump by raising both hands, crouch by ducking",
         "Menus, videos and the main menu on a fixed curved screen; cutscenes and climbing held steady",
-        "Bundled Mesa Turnip graphics driver built for the Quest, and a shader warm-up on the first start"
-      ],
+        "Bundled Mesa Turnip graphics driver built for the Quest, and a shader warm-up on the first start",
+        "Physics rebuild spread over four CPU threads: less stutter in physics-heavy scenes"
+        ],
       "needs": [
         "Meta Quest 3 (tested); Quest 2 / Pro / 3S untested",
         "Your own *Mirror's Edge* from **GOG**, installed on a **Windows x64 PC** (other releases don't work)",
@@ -5481,7 +5482,7 @@
         "Enable developer mode on your Quest and turn on USB debugging.",
         "Download **RunnerBuilder.exe** below and start it on your Windows PC. It isn't signed, so Windows may warn you the first time.",
         "Choose the folder of your installed GOG game, accept the Android SDK terms and press **Build**. Choose your Quest (USB cable or Wi-Fi debugging): the game files are copied to it while the app is built (about 5 minutes on a fast PC, up to half an hour on a slow one), and the app is installed at the end.",
-        "On the Quest, start **Mirror's Edge** from *Library → Unknown Sources* and press Play. The first start prepares the shaders for a few seconds."
+        "On the Quest, start **Mirrors Edge VR** from *Library → Unknown Sources* and press Play. The first start prepares the shaders for a few seconds."
       ],
       "controls_diagram": {
         "left": {

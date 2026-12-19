@@ -80,6 +80,25 @@
  ],
  "VPinball-VR": [
   {
+   "tag": "v0.53-beta",
+   "name": "Beta 0.53: coin door on long press of the left menu button",
+   "date": "2026-12-17T16:11:33Z",
+   "prerelease": false,
+   "url": "https://github.com/SgtBilko76/VPinball-VR/releases/tag/v0.53-beta",
+   "assets": [
+    {
+     "name": "SHA256SUMS",
+     "size": 92,
+     "url": "https://github.com/SgtBilko76/VPinball-VR/releases/download/v0.53-beta/SHA256SUMS"
+    },
+    {
+     "name": "VPinball-VR-Beta-0.53.apk",
+     "size": 93901686,
+     "url": "https://github.com/SgtBilko76/VPinball-VR/releases/download/v0.53-beta/VPinball-VR-Beta-0.53.apk"
+    }
+   ]
+  },
+  {
    "tag": "v0.52-beta",
    "name": "Beta 0.52: settings crash fix + physical gamepad/keyboard input",
    "date": "2026-12-07T17:21:00Z",
@@ -1046,6 +1065,30 @@
   }
  ],
  "mirrorsedge-vr": [
+  {
+   "tag": "v1.0.1-vr",
+   "name": "Mirror's Edge VR 1.0.1-vr: physics performance and the app rename",
+   "date": "2026-12-19T18:44:39Z",
+   "prerelease": false,
+   "url": "https://github.com/SgtBilko76/mirrorsedge-vr/releases/tag/v1.0.1-vr",
+   "assets": [
+    {
+     "name": "RunnerBuilder.exe",
+     "size": 7659008,
+     "url": "https://github.com/SgtBilko76/mirrorsedge-vr/releases/download/v1.0.1-vr/RunnerBuilder.exe"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 174,
+     "url": "https://github.com/SgtBilko76/mirrorsedge-vr/releases/download/v1.0.1-vr/SHA256SUMS.txt"
+    },
+    {
+     "name": "THIRD-PARTY-NOTICES.txt",
+     "size": 19225,
+     "url": "https://github.com/SgtBilko76/mirrorsedge-vr/releases/download/v1.0.1-vr/THIRD-PARTY-NOTICES.txt"
+    }
+   ]
+  },
   {
    "tag": "v1.0.0-vr",
    "name": "Mirror's Edge VR 1.0.0-vr",
