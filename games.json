@@ -5456,6 +5456,7 @@
       "slug": "mirrorsedge",
       "name": "Mirror's Edge VR",
       "repo": "mirrorsedge-vr",
+      "show_releases": 1,
       "category": "native",
       "tagline": "Faith's rooftop runs in stereo 3D, with your head as her view and your hands as her hands, standalone on Meta Quest 3.",
       "about": [

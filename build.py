@@ -521,7 +521,8 @@ def build_game(site, cats, game, rels, prev_g, next_g):
         notes = "<h3>Good to know</h3><ul class=\"notes\">" + "".join(f"<li>{inline(n)}</li>" for n in game["notes"]) + "</ul>"
 
     downloads = []
-    for i, r in enumerate(releases[:3]):
+    # "show_releases" caps how many releases the page lists (default 3).
+    for i, r in enumerate(releases[:game.get("show_releases", 3)]):
         files = "".join(
             f'<li><a class="file" href="{esc(a["url"])}">{DL}<span>{esc(a["name"])}</span><small>{human_size(a["size"])}</small></a></li>'
             for a in r["assets"]) or '<li class="note">No files attached.</li>'
