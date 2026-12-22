@@ -1066,6 +1066,30 @@
  ],
  "mirrorsedge-vr": [
   {
+   "tag": "v1.0.4-vr",
+   "name": "Mirror's Edge VR 1.0.4-vr: stability (serial physics default)",
+   "date": "2026-12-22T19:18:15Z",
+   "prerelease": false,
+   "url": "https://github.com/SgtBilko76/mirrorsedge-vr/releases/tag/v1.0.4-vr",
+   "assets": [
+    {
+     "name": "RunnerBuilder.exe",
+     "size": 7659520,
+     "url": "https://github.com/SgtBilko76/mirrorsedge-vr/releases/download/v1.0.4-vr/RunnerBuilder.exe"
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 174,
+     "url": "https://github.com/SgtBilko76/mirrorsedge-vr/releases/download/v1.0.4-vr/SHA256SUMS.txt"
+    },
+    {
+     "name": "THIRD-PARTY-NOTICES.txt",
+     "size": 19225,
+     "url": "https://github.com/SgtBilko76/mirrorsedge-vr/releases/download/v1.0.4-vr/THIRD-PARTY-NOTICES.txt"
+    }
+   ]
+  },
+  {
    "tag": "v1.0.3-vr",
    "name": "Mirror's Edge VR 1.0.3-vr",
    "date": "2026-12-21T17:37:58Z",
